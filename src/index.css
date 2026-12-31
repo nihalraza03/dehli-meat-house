@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+/* Fonts are inside public/fonts, so the page also works without internet */
+@font-face {
+  font-family: "Alegreya Sans";
+  src: url("/fonts/alegreya-sans-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+}
+@font-face {
+  font-family: "Alegreya Sans";
+  src: url("/fonts/alegreya-sans-latin-500-normal.woff2") format("woff2");
+  font-weight: 500;
+}
+@font-face {
+  font-family: "Alegreya Sans";
+  src: url("/fonts/alegreya-sans-latin-700-normal.woff2") format("woff2");
+  font-weight: 700;
+}
+@font-face {
+  font-family: "Alegreya Sans";
+  src: url("/fonts/alegreya-sans-latin-800-normal.woff2") format("woff2");
+  font-weight: 800;
+}
+@font-face {
+  font-family: "Noto Nastaliq Urdu";
+  src: url("/fonts/noto-nastaliq-urdu-arabic-700-normal.woff2") format("woff2");
+  font-weight: 700;
+}
+
+/* Brand colors. --color-plum gives us bg-plum, text-plum, border-plum ... */
+@theme {
+  --color-plum: #4a1840;
+  --color-plum-dark: #35102e;
+  --color-haldi: #f7b91c;
+  --color-mirch: #b3261e;
+  --color-dhania: #2c6a3f;
+  --color-pyaz: #f7f1f6;
+  --color-ink: #2b1326;
+  --color-soft: #725a6d;
+
+  --font-sans: "Alegreya Sans", "Trebuchet MS", sans-serif;
+  --font-urdu: "Noto Nastaliq Urdu", serif;
+}
+
+html {
+  font-variant-numeric: lining-nums;
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-mirch);
+  outline-offset: 2px;
+}
+
+nav :focus-visible {
+  outline-color: var(--color-haldi);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
