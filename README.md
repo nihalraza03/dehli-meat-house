@@ -5,6 +5,15 @@ Web Engineering, Assignment 1 (User Portal), Group 9.
 
 React + Tailwind, Context API, Node.js + Express, MySQL.
 
+## Live demo (Assignment 1)
+
+| Part | Link |
+| --- | --- |
+| Site | https://dehli-meat-house.vercel.app |
+| API | https://dehli-meat-house-api.vercel.app/api/menu |
+
+Both links are deployed from the [`assignment-1`](https://github.com/nihalraza03/dehli-meat-house/tree/assignment-1) branch, which holds the Assignment 1 version. Later work goes on `main`.
+
 ## Run it on a laptop
 
 1. Start **MySQL** in XAMPP. In phpMyAdmin, import `database/foodhub.sql` (once).
